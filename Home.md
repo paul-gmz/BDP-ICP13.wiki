@@ -33,6 +33,7 @@ Bonus
 1. Result of bonus questions (label propagation & BFS)
 ![](https://github.com/paul-gmz/BDP-ICP13/blob/master/Documentation/bonus1.PNG)
 ## Issues/Limitations
+I haven't encountered any issues in this ICP. It wasn't very complicated and went pretty smooth.
 ## References
 https://towardsdatascience.com/label-propagation-demystified-cd5390f27472
 

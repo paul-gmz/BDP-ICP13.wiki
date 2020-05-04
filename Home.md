@@ -13,7 +13,25 @@ Graph processing is an important aspect of analysis that applies to a lot of use
 ![](https://github.com/paul-gmz/BDP-ICP13/blob/master/Documentation/4.PNG)
 1. Saving graphs to a file 
 ![](https://github.com/paul-gmz/BDP-ICP13/blob/master/Documentation/5.PNG)
+
+Bonus
+1. Label Propagation Algorithm is an iterative algorithm where we assign labels to unlabelled points by propagating labels through the dataset. BFS finds the shortest path(s) from one vertex (or a set of vertices) to another vertex (or a set of vertices). Here I am implementing label propagation algorithm & BFS in the above created graph frame.
+![](https://github.com/paul-gmz/BDP-ICP13/blob/master/Documentation/bonus.PNG) 
 ### Output
+1. Output of step 1
+![](https://github.com/paul-gmz/BDP-ICP13/blob/master/Documentation/out1.PNG)
+1. Result of step 2 (triangle count)
+![](https://github.com/paul-gmz/BDP-ICP13/blob/master/Documentation/out2.PNG)
+1. Result of step 3 (Shortest path)
+![](https://github.com/paul-gmz/BDP-ICP13/blob/master/Documentation/out3.PNG)
+1. Result of step 4 (PageRank)
+![](https://github.com/paul-gmz/BDP-ICP13/blob/master/Documentation/out4.PNG)
+1. Result of step 5 (saving graph frame to a file)
+![](https://github.com/paul-gmz/BDP-ICP13/blob/master/Documentation/out5.PNG)
+
+Bonus
+1. Result of bonus questions (label propagation & BFS)
+![](https://github.com/paul-gmz/BDP-ICP13/blob/master/Documentation/bonus1.PNG)
 ## Issues/Limitations
 ## References
 https://towardsdatascience.com/label-propagation-demystified-cd5390f27472
